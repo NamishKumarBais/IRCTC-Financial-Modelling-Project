@@ -10,4 +10,6 @@
 - ROE rose from 10.94% to 31.08%.
 - Sales fell 65.70% in FY21, then recovered strongly.
 
-*Tool: Microsoft Excel
+**Tool:** Microsoft Excel
+
+[View IRCTC Excel Model](https://1drv.ms/x/c/E34D6C98D854FC18/IQAjfrcoDF6lSJk4mB5L9gF5AcN72UHvaY6HyMuyLZ3XXtw?e=YcjZTN)
