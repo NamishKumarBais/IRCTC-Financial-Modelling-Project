@@ -14,3 +14,5 @@
 
 [View IRCTC Excel Model](https://1drv.ms/x/c/E34D6C98D854FC18/IQAjfrcoDF6lSJk4mB5L9gF5AXxmOZIMY5An9uPXOOmlG4I?e=e7JQFB)
 
+**Prepared By**: Namish Kumar Bais, MBA Finance
+
