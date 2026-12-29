@@ -1,14 +1,14 @@
-# IRCTC: Financial Model
-
 ## What I did
-- Analyzed financial statements and ratios for FY2015–FY2024.
-- Estimated cost of capital and built an FCFF-based DCF model.
+- Collected DMart's financial data for 10 years in a Data Sheet and built linked income statement, balance sheet and cash flow statements.
+- Tracked sales growth, margins, EPS and cash flows over the years.
+- Did a DuPont analysis for FY2017–FY2023 to break ROE into net profit margin, asset turnover and equity multiplier.
 
-## Key findings
-- EBITDA margin rose from 14.36% to 34.30%.
-- Net profit margin rose from 4.59% to 23.51%.
-- ROE rose from 10.94% to 31.08%.
-- Sales fell 65.70% in FY21, then recovered strongly.
+## What I found
+- ROE fell from 17.9% to 16.0%, even though profits grew.
+- Net profit margin rose from 4.0% to 5.6%.
+- The equity multiplier dropped from 1.66x to 1.13x, so DMart relied less on borrowed money.
+- ROA rose from 10.7% to 14.2%.
+- So the fall in ROE came from lower leverage, not from weaker operations.
 
 **Tool:** Microsoft Excel
 
